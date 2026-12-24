@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main-container">
+        <label for="bill">Bill:<br>
+            $<input type="number" id="bill" placeholder="0">
+        </label>
+
+        <div class="tip">
+            <p>Select Tip:</p>
+            <button type="button" class="tip-jar">5%</button>
+            <button type="button" class="tip-jar">10%</button>
+            <button type="button" class="tip-jar">15%</button>
+            <button type="button" class="tip-jar">25%</button>
+            <button type="button" class="tip-jar">50%</button>
+            <input type="number" class="custom" placeholder="Custom%">
+        </div>
+
+        <label for="people">Number of people:<br>
+            <input type="number" id="people" class="people" placeholder="1">
+        </label>
+
+        <div class="final-bill">
+            <label for="tip-amt">Total Tip:
+                <input type="text" id="tip-amt" class="tip-amt" disabled><br>
+            </label>
+            <label for="total-bill">Total bill/per-person:
+                <input type="text" id="total-bill" class="total-bill" disabled>
+            </label>
+            <button type="button" class="calculate">Calculate</button>
+        </div>
+
+        <button type="button" class="reset-btn">Reset</button>
+    </div>
+
+    <div class="payment">
+        <button id="cash" type="button">Proceed With Cash</button>
+        <button id="card" type="button">Proceed With Card</button>
+        <button id="online" type="button">Proceed With Online Payment</button>
+    </div>
+
+   <script src="/Tip calculator/payment/payment.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
